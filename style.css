@@ -1,0 +1,34 @@
+body{
+  font-family: sans-serif;
+  background-color:#92e8a9 ;
+  margin: 0;
+  padding: 20px;
+}
+h1{
+    color: #740c94;
+    text-align: center;
+    background-color: #44e324;
+    padding: 20px;
+}
+nav{
+   text-align: center;
+   margin: 25px;
+}
+a{
+     text-decoration: none;
+     color: #a32249;
+     background-color: #bbfcea;
+     padding: 10px;
+}
+h2{
+    color: #740c94;
+    text-align: center;
+}
+p{
+    color:#08435e;
+}
+li{
+     color:#08435e;
+}
+
+/*Зроби цей сайт красивим 😉*/
